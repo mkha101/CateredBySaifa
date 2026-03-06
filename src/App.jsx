@@ -1,11 +1,13 @@
 import Navbar from './components/Navbar'
+import Hero from './components/Hero'
 
 function App() {
   return (
     <div>
       <Navbar />
-      <main className="pt-16">
-        <p className="p-8">Sections coming soon...</p>
+      <main>
+        <Hero />
+        <p className="p-8">More sections coming...</p>
       </main>
     </div>
   )
