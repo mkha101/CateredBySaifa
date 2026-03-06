@@ -27,7 +27,7 @@ export default function About() {
               Hi, I'm Saifa — and food has always been my love language. Growing up, every celebration, every gathering, every quiet evening was marked by the aromas coming from our kitchen.
             </p>
             <p className="text-brown-light leading-relaxed mb-5">
-              Catered by Saifa was born from a simple belief: that great food brings people together. Whether it's a wedding reception, a corporate lunch, or a backyard birthday party, I pour the same care into every dish as I would for my own family.
+              Plated by Saifa was born from a simple belief: that great food brings people together. Whether it's a wedding reception, a corporate lunch, or a backyard birthday party, I pour the same care into every dish as I would for my own family.
             </p>
             <p className="text-brown-light leading-relaxed">
               Every menu is thoughtfully crafted, every detail considered — because your moments deserve nothing less.

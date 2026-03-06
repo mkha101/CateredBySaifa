@@ -10,7 +10,7 @@ export default function Navbar() {
     <nav aria-label="Main navigation" className="fixed top-0 left-0 right-0 z-50 bg-cream/90 backdrop-blur-sm border-b border-brown/10">
       <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
         <span className="font-serif text-xl text-brown font-semibold tracking-wide">
-          Catered by Saifa
+          Plated by Saifa
         </span>
         <ul className="hidden md:flex gap-8">
           {links.map(({ label, href }) => (

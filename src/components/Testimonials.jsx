@@ -5,7 +5,7 @@ const testimonials = [
     event: "Wedding Reception",
   },
   {
-    quote: "We hired Catered by Saifa for our company lunch and it was the best decision. Professional, delicious, and the team made everyone feel at home.",
+    quote: "We hired Plated by Saifa for our company lunch and it was the best decision. Professional, delicious, and the team made everyone feel at home.",
     name: "Sarah M.",
     event: "Corporate Lunch",
   },
