@@ -1,6 +1,8 @@
 export default function Hero() {
   return (
     <section
+      id="hero"
+      aria-label="Hero"
       className="relative h-screen flex items-center justify-center text-center overflow-hidden"
       style={{
         backgroundImage: 'url(/EventPhotos/IMG_9664.JPG)',
