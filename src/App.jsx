@@ -3,6 +3,7 @@ import Hero from './components/Hero'
 import About from './components/About'
 import Gallery from './components/Gallery'
 import Testimonials from './components/Testimonials'
+import Contact from './components/Contact'
 
 function App() {
   return (
@@ -13,7 +14,7 @@ function App() {
         <About />
         <Gallery />
         <Testimonials />
-        <p className="p-8">Contact coming...</p>
+        <Contact />
       </main>
     </div>
   )
