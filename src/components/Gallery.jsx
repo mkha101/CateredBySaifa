@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useCallback } from 'react'
 import Lightbox from './Lightbox'
 
 const photos = [
@@ -8,6 +8,7 @@ const photos = [
 
 export default function Gallery() {
   const [selected, setSelected] = useState(null)
+  const handleClose = useCallback(() => setSelected(null), [])
 
   return (
     <section id="gallery" aria-label="Gallery" className="py-24 bg-[#F3EDE4]">
@@ -22,9 +23,9 @@ export default function Gallery() {
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {photos.map((photo, i) => (
+          {photos.map((photo) => (
             <button
-              key={i}
+              key={photo.src}
               className="overflow-hidden rounded-xl group focus:outline-none focus:ring-2 focus:ring-terracotta"
               onClick={() => setSelected(photo)}
               aria-label={`View ${photo.alt} in full screen`}
@@ -44,7 +45,7 @@ export default function Gallery() {
         <Lightbox
           src={selected.src}
           alt={selected.alt}
-          onClose={() => setSelected(null)}
+          onClose={handleClose}
         />
       )}
     </section>
