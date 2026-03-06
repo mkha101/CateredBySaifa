@@ -12,7 +12,7 @@ export default function Navbar() {
         <span className="font-serif text-xl text-brown font-semibold tracking-wide">
           Catered by Saifa
         </span>
-        <ul className="flex gap-8">
+        <ul className="hidden md:flex gap-8">
           {links.map(({ label, href }) => (
             <li key={label}>
               <a
