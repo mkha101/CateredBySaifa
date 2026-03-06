@@ -72,7 +72,7 @@ export default function Contact() {
                 <p className="text-brown-light">We'll be in touch soon to discuss your event.</p>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="space-y-5" noValidate>
+              <form onSubmit={handleSubmit} className="space-y-5">
                 <div>
                   <label htmlFor="name" className="block text-xs uppercase tracking-widest text-terracotta font-medium mb-2">
                     Name
